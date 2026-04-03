@@ -16,7 +16,7 @@ hash: 0123456789abcdef0123456789abcdef01234567
 # If a disc image is found, decomp-toolkit will fetch all objects from the disc image instead of the filesystem.
 # For example, if `game.iso` exists in the `object_base`, the object path would become the VFS path
 # `orig/GAMEID/game.iso:sys/main.dol`. See information on the VFS above.
-object_base: orig/GAMEID
+object_base: orig/R64P01
 # (optional) If true, objects will be extracted from a disc image into `object_base`.
 # This allows users to delete the disc image after the initial build to save space.
 # Enabled by default if `object_base` is set.
